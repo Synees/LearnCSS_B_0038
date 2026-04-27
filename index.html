@@ -1,80 +1,361 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pertemuan 2</title>
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portofolio</title>
 
+    <link rel="shortcut icon" href="https://upload.wikimedia.org/wikipedia/commons/a/a2/Kementerian_BUMN_%28logo_only%29.png" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
     <header>
-<h1>This is header</h1>
-    <div>
-        <a href="#about-me">About</a>
+      <h1>Faaza<span class="accent">.</span></h1>
+      <nav>
+        <a href="#about-me" class="aktif">About</a>
         <a href="#project">Project</a>
         <a href="#skill">Skill</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
         <a href="#contact">Contact</a>
-    </div>
+      </nav>
     </header>
+
     <main>
-        <section id="about-me">
-            <h2>About me</h2>
-            <p>Hello <br>my name is faaza</p>
-            <p>I'm software enggineer</p>
-            <p>I'm from UISI</p>
-            <img src="LOGO UISI.png" height="150px" width="150px">
-        </section>
-        <section id="project">
-            <h2>My Projects</h2>
-            <article>
-                <h3>Company Profiles</h3>
-                <img src="LOGO UISI.png" height="100px" width="100px">
-                <p>This is company profile website</p>
-                <button>See Projects</button>
-            </article>
-            
-            <article>
-                <h3>Inventory</h3>
-                <img src="LOGO UISI.png" height="100px" width="100px">
-                <p>This is Inventory</p>
-                <button>See Inventory</button>
-            </article>
-        </section>
+      <section id="about-me">
+        <div class="hero-kiri">
+          <span class="badge">Available for work</span>
+          <p class="greeting">Halo, I'm</p>
+          <h2>Muhammad Faaza</h2>
+          <p class="role">Software Engineer</p>
+          <p class="hero-desc">
+            I build clean, performant web applications with modern technologies.
+          </p>
+          
+          <div class="hero-tombol">
+            <button class="btn-primary">Got a project?</button>
+            <button class="btn-outline">My resume</button>
+          </div>
+        </div>
+        <div class="hero-kanan">
+          <div class="hero-img-wrapper">
+            <img src="Foto Faaza.png" alt="Foto Faaza" />
+          </div>
+        </div>
+      </section>
+      
+      <section id="project">
+        <span class="section-label">Portfolio</span>
+        <h2>My Projects</h2>
+        <p class="section-desc">
+          A selection of recent work I've been involved in.
+        </p>
 
-        <section id="skill">
-            <h2>My Skills</h2>
-            <ul>
-                <li>Html</li>
-                <li>Css</li>
-                <li>JavaScript</li>
-            </ul>
-        </section>
+        <div class="project-grid">
+          <article>
+            <div class="project-img">
+              <img src="projek.png" alt="logo projek" />
+            </div>
+            <div class="project-body">
+              <h3>Company Profile</h3>
+              <p>
+                Website company profile untuk program studi Informatika UISI
+              </p>
+              <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JS</span>
+              </div>
+              <button>Lihat Project</button>
+            </div>
+          </article>
 
-        <section id="contact">
-            <h2>Contact</h2>
-            <article>
-                <p>Phone: </p>
-                <p>Email: </p>
-                <p>Instagram: </p>                
-            </article>
+          <article>
+            <div class="project-img">
+              <img src="inventory.jpg" alt="logo inventory" />
+            </div>
+            <div class="project-body">
+              <h3>Website Inventory</h3>
+              <p>Sistem manajemen inventory berbasis web untuk perusahaan.</p>
+              <div class="project-tags">
+                <span>PHP</span>
+                <span>MySQL</span>
+                <span>Tailwind</span>
+              </div>
+              <button>Lihat Project</button>
+            </div>
+          </article>
 
-            <h3>Send Me</h3>
+          <article>
+            <div class="project-img">
+              <img src="projek.png" alt="logo projek" />
+            </div>
+            <div class="project-body">
+              <h3>Company Profile</h3>
+              <p>
+                Website company profile untuk program studi Informatika UISI.
+              </p>
+              <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JS</span>
+              </div>
+              <button>Lihat Project</button>
+            </div>
+          </article>
+
+          <article>
+            <div class="project-img">
+              <img src="inventory.jpg" alt="logo inventory" />
+            </div>
+            <div class="project-body">
+              <h3>Website Inventory</h3>
+              <p>Sistem manajemen inventory berbasis web untuk perusahaan.</p>
+              <div class="project-tags">
+                <span>PHP</span>
+                <span>MySQL</span>
+                <span>Tailwind</span>
+              </div>
+              <button>Lihat Project</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="skill">
+        <span class="section-label">Expertise</span>
+        <h2>My Skills</h2>
+        <p class="section-desc">Technologies I work with on a daily basis.</p>
+        <ul>
+          <li>
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+              alt="html" />
+            <p>HTML</p>
+          </li>
+          <li>
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+              alt="css" />
+            <p>CSS</p>
+          </li>
+          <li>
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+              alt="javascript" />
+            <p>JavaScript</p>
+          </li>
+          <li>
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+              alt="react" />
+            <p>React</p>
+          </li>
+          <li>
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg"
+              alt="php" />
+            <p>PHP</p>
+          </li>
+          <li>
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
+              alt="mysql" />
+            <p>MySQL</p>
+          </li>
+          <li>
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"
+              alt="git" />
+            <p>Git</p>
+          </li>
+          <li>
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+              alt="python" />
+            <p>Python</p>
+          </li>
+          <li>
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"
+              alt="Java" />
+            <p>Java</p>
+          </li>
+          <li>
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg"
+              alt="c" />
+            <p>C</p>
+          </li>
+          <li>
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg"
+              alt="csharp" />
+            <p>C#</p>
+          </li>
+          <li>
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg"
+              alt="rust" />
+            <p>Rust</p>
+          </li>
+          <li>
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg"
+              alt="flutter" />
+            <p>Flutter</p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Section riwayat pendidikan -->
+      <section id="education">
+        <span class="section-label">Academic</span>
+        <h2>Riwayat Pendidikan</h2>
+        <p class="section-desc">Latar belakang pendidikan saya</p>
+        <div class="journey-container">
+          <div class="journey-card">
+            <div class="journey-header">
+              <h3>S1 Informatika</h3>
+              <span class="journey-tag">2024 - sekarang</span>
+            </div>
+            <p class="journey-place">Universitas Internasional Semen Indonesia</p>
+            <p class="journey-desc">Mempleajari dasar pmerograman, struktur basis data, serta algoritma dan struktur data</p>
+          </div>
+            <div class="journey-card">
+            <div class="journey-header">
+              <h3>Rekayasa Perangkat Lunak</h3>
+              <span class="journey-tag">2021 - 2024</span>
+            </div>
+            <p class="journey-place">SMK Negeri 1 Bontang</p>
+            <p class="journey-desc">Mempelajari tentang laravel, django, dan python dasar</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section riwayat pekerjaan -->
+      <section id="experience">
+        <span class="section-label">Career</span>
+        <h2>Riwayat Pekerjaan</h2>
+        <p class="section-desc">Pengalaman pekerjaan yang tealh saya lakukan</p>
+        <div class="journey-container">
+          <div class="journey-card">
+            <div class="journey-header">
+              <h3>Web Developer</h3>
+              <span class="journey-tag">Januari 2024 - Maret 2024</span>
+            </div>
+            <p class="journey-place">PT. Freeport Indonesia</p>
+            <p class="journey-desc">
+              Membangun fitur frontend menggunakan JavaScript dan mengelola database sistem inventaris perusahaan
+            </p>
+          </div>
+
+          <div class="journey-card">
+            <div class="journey-header">
+              <h3>Software Engineer</h3>
+              <span class="journey-tag">Oktober 2023 - Desember 2024</span>
+            </div>
+            <p class="journey-place">PT. Pupuk Indonesia</p>
+            <p class="journey-desc">
+              Mempelajar web3 dan membangun aplikasi berbasis blockchain untuk manajemen rantai pasok pupuk 
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <span class="section-label">Get in Touch</span>
+        <h2>Contact Me</h2>
+        <p class="section-desc">
+          Have a question or want to work together? Drop me a message!
+        </p>
+
+        <div class="contact-wrapper">
+          <div class="contact-info">
+            <h3>Let's connect</h3>
+            <div class="info-item">
+              <span class="info-icon">&#9993;</span>
+              <div>
+                <p class="info-label">Email</p>
+                <a href="mailto:faaza0106@gmail.com">faaza0106@gmail.com</a>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">&#9742;</span>
+              <div>
+                <p class="info-label">Phone</p>
+                <a href="tel:+6281280045435">+62 812-8004-5435</a>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">&#9873;</span>
+              <div>
+                <p class="info-label">Location</p>
+                <a href="https://maps.google.com/?q=Gresik, Indonesia" target="_blank">Gresik, Indonesia</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form">
+            <h3>Send me a message</h3>
             <form action="">
-                <div>
-                    <label for="Name">Name: </label>
-                    <input type="text" id="Name" text="Name" placeholder="">
-                </div>
-                <br>
-
-                <div>
-                    <label for="Message">Message: </label>
-                    <input type="text" id="Message" text="Message" placeholder="">
-                </div>
-                <br>
-                <button>Submit</button>
+              <div>
+                <label for="name">Nama</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Masukkan nama anda" />
+              </div>
+              <div>
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Masukkan email anda" />
+              </div>
+              <div>
+                <label for="message">Pesan</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  placeholder="Masukkan pesan anda"></textarea>
+              </div>
+              <button type="submit">Kirim Pesan</button>
             </form>
-        </section>
+          </div>
+        </div>
+      </section>
     </main>
-    <footer><p>copyright by author</p></footer>
-</body>
+
+    <footer>
+      <div class="footer-content">
+        <div class="footer-brand">
+          <h3>Faaza<span class="accent">.</span></h3>
+          <p>
+            Software Engineer based in Gresik, building modern web
+            experiences.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <a href="#about-me">About</a>
+          <a href="#project">Projects</a>
+          <a href="#skill">Skills</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-social">
+          <h4>Follow Me</h4>
+          <a href="https://github.com/Synees">GitHub</a>
+          <a href="https://www.linkedin.com/in/muhammad-faaza-fad-la-rs-3a75b8333/">LinkedIn</a>
+          <a href="https://www.instagram.com/muhammadfaaza._/">Instagram</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Faaza. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
 </html>
